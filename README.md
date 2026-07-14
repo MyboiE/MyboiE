@@ -5,3 +5,14 @@
 
 </div>
 
+<br/>
+
+```yaml
+goal:       [Aspiring DevSecOps Engineer]
+currently:  [Learning Cloud Infrastructure, CI/CD, Containerization]
+exploring:  [Docker, Kubernetes, Linux, Security Automation]
+projects:   [Personal Web Applications, Security Labs, Learning Projects]
+mindset:    [Build, Learn, Secure, Repeat]
+```
+
+<br clear="right"/>
