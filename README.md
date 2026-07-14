@@ -5,8 +5,3 @@
 
 </div>
 
-<div align="center">
-  
-<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=MyboiE&theme=rust-ferris-dark&hide_border=true&card_width=600" alt="GitHub Streak" /></a>
-
-</div>
