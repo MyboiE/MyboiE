@@ -4,8 +4,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:3D2314,35:8C3B1E,65:C1501F,85:E8772E,100:F4A940&height=155&section=header&text=Nizar%20Dangkua&fontSize=44&fontColor=FFF1D6&fontAlignY=38&desc=Informatics%20Engineering%20%40%20Kalimantan%20Institute%20of%20Technology&descSize=15&descAlignY=63&animation=fadeIn" alt="Nizar Dangkua banner" />
 
 <!-- Typing Terminal Intro (rata kiri) -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F7801A&width=435&lines=echo+%22%24%28%3CMyboiE.md%29%22;Eager+to+learn+everything+about+Machine+learniing+%26+Internet+of+Things" alt="Typing SVG" /></a>
-
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F7801A&width=435&lines=echo+%22%24%28%3CMyboiE.md%29%22;Eager+to+learn+everything+about+Machine+learning+%26+Internet+of+Things" alt="Typing SVG" /></a>
 <br>
 
 <!-- Quick Badges -->
