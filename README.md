@@ -1,4 +1,4 @@
-<div align="center">
+<div align="left">
 
 <!-- Header Banner -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1A2A38,42:406B8C,75:B8322A,100:E86428&height=155&section=header&text=Nizar%20Dangkua&fontSize=44&fontColor=F4F8FC&fontAlignY=38&desc=Informatics%20Engineering%20%40%20Kalimantan%20Institute%20of%20Technology&descSize=15&descAlignY=63&animation=fadeIn" alt="Nizar Dangkua banner" />
