@@ -1,27 +1,27 @@
 <div align="left">
 
 <!-- Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1A2A38,42:406B8C,75:B8322A,100:E86428&height=155&section=header&text=Nizar%20Dangkua&fontSize=44&fontColor=F4F8FC&fontAlignY=38&desc=Informatics%20Engineering%20%40%20Kalimantan%20Institute%20of%20Technology&descSize=15&descAlignY=63&animation=fadeIn" alt="Nizar Dangkua banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:3D2314,35:8C3B1E,65:C1501F,85:E8772E,100:F4A940&height=155&section=header&text=Nizar%20Dangkua&fontSize=44&fontColor=FFF1D6&fontAlignY=38&desc=Informatics%20Engineering%20%40%20Kalimantan%20Institute%20of%20Technology&descSize=15&descAlignY=63&animation=fadeIn" alt="Nizar Dangkua banner" />
 
-<!-- Typing Terminal Intro -->
+<!-- Typing Terminal Intro (rata kiri) -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=900&color=F4B24A&center=true&vCenter=true&multiline=true&width=720&height=75&lines=%24+echo+%22%24(%3CMyboiE.txt)%22;Exploring+hardware%2C+data%2C+and+intelligent+software." alt="Terminal intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=900&color=E8772E&center=false&vCenter=true&multiline=true&width=720&height=75&lines=%24+echo+%22%24(%3CMyboiE.txt)%22;Exploring+hardware%2C+data%2C+and+intelligent+software." alt="Terminal intro" />
 </a>
 
 <br>
 
 <!-- Quick Badges -->
 <p>
-  <img src="https://komarev.com/ghpvc/?username=MyboiE&style=for-the-badge&color=C8322E&label=VIEWS" alt="Profile views" />
-  <img src="https://img.shields.io/badge/Balikpapan%2C_ID-ITK-406B8C?style=for-the-badge&logo=googlemaps&logoColor=89B8D4&labelColor=161B22" alt="Balikpapan, ITK" />
-  <img src="https://img.shields.io/badge/Focus-IoT_%7C_ML_%7C_CV-2D9E7A?style=for-the-badge&labelColor=161B22" alt="Focus: IoT, ML, CV" />
+  <img src="https://komarev.com/ghpvc/?username=MyboiE&style=for-the-badge&color=8C3B1E&label=VIEWS" alt="Profile views" />
+  <img src="https://img.shields.io/badge/Balikpapan%2C_ID-ITK-C1501F?style=for-the-badge&logo=googlemaps&logoColor=FFF1D6&labelColor=3D2314" alt="Balikpapan, ITK" />
+  <img src="https://img.shields.io/badge/Focus-IoT_%7C_ML_%7C_CV-E8772E?style=for-the-badge&labelColor=3D2314" alt="Focus: IoT, ML, CV" />
 </p>
 
 <!-- Hapus komentar HTML di bawah kalau ingin menambahkan tombol kontak -->
 <!--
 <p>
-  <a href="mailto:emailkamu@example.com"><img src="https://img.shields.io/badge/Email-E86428?style=flat-square&logo=gmail&logoColor=white&labelColor=161B22" alt="Email" /></a>
-  <a href="https://linkedin.com/in/username-kamu"><img src="https://img.shields.io/badge/LinkedIn-406B8C?style=flat-square&logo=linkedin&logoColor=89B8D4&labelColor=161B22" alt="LinkedIn" /></a>
+  <a href="mailto:emailkamu@example.com"><img src="https://img.shields.io/badge/Email-E8772E?style=flat-square&logo=gmail&logoColor=FFF1D6&labelColor=3D2314" alt="Email" /></a>
+  <a href="https://linkedin.com/in/username-kamu"><img src="https://img.shields.io/badge/LinkedIn-C1501F?style=flat-square&logo=linkedin&logoColor=FFF1D6&labelColor=3D2314" alt="LinkedIn" /></a>
 </p>
 -->
 
@@ -88,13 +88,13 @@ motto:    "Hardware + Data + Intelligent Software"
 
 <div align="center">
 
-<a href="https://www.githubstats.tech"><img alt="MyboiE's GitHub Stats" src="https://www.githubstats.tech/api/card?username=MyboiE&theme=slateorange&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_year=1&show_top_repo=1&show_profile=0&show_top_percent=0&contrib_stars=1" /></a>alt="GitHub Stats" />
+<a href="https://www.githubstats.tech"><img alt="MyboiE's GitHub Stats" src="https://www.githubstats.tech/api/card?username=MyboiE&theme=slateorange&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_year=1&show_top_repo=1&show_profile=0&show_top_percent=0&contrib_stars=1" /></a>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MyboiE&layout=compact&hide_border=true&bg_color=161B22&title_color=F4B24A&text_color=D6E4EE" alt="Top Languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MyboiE&layout=compact&hide_border=true&bg_color=3D2314&title_color=F4A940&text_color=FFF1D6" alt="Top Languages" />
 
 </div>
 
 <br>
 
 <!-- Footer Wave -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:E86428,25:B8322A,58:406B8C,100:1A2A38&height=100&section=footer" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F4A940,15:E8772E,35:C1501F,65:8C3B1E,100:3D2314&height=100&section=footer" alt="" />
