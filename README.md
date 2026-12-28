@@ -59,7 +59,7 @@ motto    : "To be a Star, You Must Burn""
   <tr>
     <td align="center" width="220"><b>Languages</b></td>
     <td align="left">
-      <img src="https://skillicons.dev/icons?i=py,c,cpp,bash&theme=dark" alt="Python, C, C++, Bash, java" />
+      <img src="https://skillicons.dev/icons?i=py,c,cpp,bash,java&theme=dark" alt="Python, C, C++, Bash, Java" />
     </td>
   </tr>
   <tr>
