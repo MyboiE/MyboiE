@@ -33,12 +33,12 @@
 ### `~/whoami`
 
 ```yaml
-name   :     Nizar Dangkua
+name   :   Nizar Dangkua
 handle :   MyboiE
-role   :     2 Years of Undergraduate Informatics Engineering Student
+role   :   2 Years of Undergraduate Informatics Engineering Student
 campus :   Kalimantan Institute of Technology
-focus  :    [IoT, Machine Learning, Computer Vision]
-motto  :    "To be a Star, You Must Burn""
+focus  :   [IoT, Machine Learning, Computer Vision]
+motto  :   "To be a Star, You Must Burn""
 ```
 
 ### `~/interests`
