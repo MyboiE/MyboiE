@@ -1,4 +1,4 @@
-<div align="right">
+<div>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=500&color=BB6C1B&center=true&vCenter=true&multiline=true&width=900&height=80&lines=echo+%22%24(%3CMyboiE.txt)%22;Hello!+I%27m+Nizar+Dangkua.;An+Informatics+Engineering+Student+at+Kalimantan+Institute+of+Technology" alt="Hello! I'm Nizar Dangkua, an Informatics Engineering student at Kalimantan Institute of Technology" /></a>
 
