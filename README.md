@@ -86,13 +86,11 @@ motto:    "Hardware + Data + Intelligent Software"
 
 ### `~/github-stats`
 
-<div align="center">
-
-<a href="https://www.githubstats.tech"><img alt="MyboiE's GitHub Stats" src="https://www.githubstats.tech/api/card?username=MyboiE&theme=slateorange&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_year=1&show_top_repo=1&show_profile=0&show_top_percent=0&contrib_stars=1" /></a>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MyboiE&layout=compact&hide_border=true&bg_color=3D2314&title_color=F4A940&text_color=FFF1D6" alt="Top Languages" />
-
-</div>
+<p align="center">
+  <img width="35%" src="https://github-readme-stats-fast.vercel.app/api?username=MyboiE&show_icons=true&rank_icon=github&include_all_commits=true&count_private=true&icon_color=E8772E&ring_color=E8772E&hide_border=true&bg_color=3D2314&title_color=F4A940&text_color=FFF1D6" alt="GitHub stats" />
+  <img width="37%" src="https://streak-stats.demolab.com/?user=MyboiE&hide_border=true&background=3D2314&stroke=8C3B1E&ring=E8772E&fire=F4A940&currStreakNum=FFF1D6&sideNums=FFF1D6&currStreakLabel=F4A940&sideLabels=FFF1D6&dates=D9A273" alt="Streak stats" />
+  <img width="26%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=MyboiE&layout=compact&langs_count=6&hide_border=true&bg_color=3D2314&title_color=F4A940&text_color=FFF1D6" alt="Top languages" />
+</p>
 
 <br>
 
