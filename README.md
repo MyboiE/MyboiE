@@ -33,19 +33,19 @@
 ### `~/whoami`
 
 ```yaml
-name:     Nizar Dangkua
-handle:   MyboiE
-role:     Informatics Engineering Student
-campus:   Kalimantan Institute of Technology
-focus:    [IoT, Machine Learning, Computer Vision]
-motto:    "Hardware + Data + Intelligent Software"
+name   :     Nizar Dangkua
+handle :   MyboiE
+role   :     2 Years of Undergraduate Informatics Engineering Student
+campus :   Kalimantan Institute of Technology
+focus  :    [IoT, Machine Learning, Computer Vision]
+motto  :    "To be a Star, You Must Burn""
 ```
 
 ### `~/interests`
 
 - 📡 **Internet of Things** — connecting sensors & devices to the real world
-- 🧠 **Machine Learning** — building models that learn from data
-- 👁️ **Computer Vision** — teaching machines to understand images
+- 🧠 **Machine Learning** — building models that learn from data to real world needs
+- 👁️ **Computer Vision** — teaching machines to sees around it
 
 <br clear="both" />
 
