@@ -5,7 +5,6 @@
 
 <!-- Typing Terminal Intro (rata kiri) -->
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F7801A&width=435&lines=echo+%22%24%28%3CMyboiE.md%29%22;Eager+to+learn+everything+about+Machine+learniing+%26+Internet+of+Things" alt="Typing SVG" /></a>
-</a>
 
 <br>
 
