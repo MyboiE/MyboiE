@@ -37,7 +37,7 @@ handle   : MyboiE
 role     : 2nd Years of Undergraduate Informatics Engineering Student
 campus   : Kalimantan Institute of Technology
 Interest : [IoT, Machine Learning, Computer Vision]
-motto    : "To be a Star, You Must Burn""
+motto    : "To be a Star, You Must Burn"
 ```
 
 ### `~/interests`
