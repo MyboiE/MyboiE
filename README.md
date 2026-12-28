@@ -6,7 +6,7 @@
 
 <br>
 
-<img align="right" width="300" src="freyja-wion.png" alt="Anime-style character in a blue and white dress" />
+<img align="right" width="300" src="Freyja-wion.png" alt="Anime-style character in a blue and white dress" />
 
 ### 👋 About Me
 
