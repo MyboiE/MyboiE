@@ -88,16 +88,13 @@ motto:    "Hardware + Data + Intelligent Software"
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=MyboiE&show_icons=true&hide_border=true&bg_color=161B22&title_color=F4B24A&icon_color=3DC195&ring_color=89B8D4&text_color=D6E4EE" alt="GitHub Stats" />
+<a href="https://www.githubstats.tech"><img alt="MyboiE's GitHub Stats" src="https://www.githubstats.tech/api/card?username=MyboiE&theme=slateorange&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_year=1&show_top_repo=1&show_profile=0&show_top_percent=0&contrib_stars=1" /></a>alt="GitHub Stats" />
+
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MyboiE&layout=compact&hide_border=true&bg_color=161B22&title_color=F4B24A&text_color=D6E4EE" alt="Top Languages" />
 
 </div>
 
 <br>
-
-<div align="center">
-  <sub><i>Thanks for stopping by! Feel free to explore my repositories below.</i></sub>
-</div>
 
 <!-- Footer Wave -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:E86428,25:B8322A,58:406B8C,100:1A2A38&height=100&section=footer" alt="" />
